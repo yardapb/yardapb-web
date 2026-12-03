@@ -1,6 +1,10 @@
 {
-  "generated": "2026-11-28T10:40:11.161Z",
+  "generated": "2026-12-03T22:20:29.131Z",
   "figs": [
+    {
+      "sw_kod": "sw1412",
+      "nazev": "K-2SO Droid - Dark Silver Chest Panel"
+    },
     {
       "sw_kod": "sw1521",
       "nazev": "Imperial Remnant AT-RT Driver"
@@ -2300,10 +2304,6 @@
     {
       "sw_kod": "sw1411",
       "nazev": "Dedra Meero"
-    },
-    {
-      "sw_kod": "sw1412",
-      "nazev": "K-2SO Droid - Dark Silver Chest Panel"
     },
     {
       "sw_kod": "sw1415",
