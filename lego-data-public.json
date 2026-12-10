@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T22:20:29.131Z",
+  "generated": "2026-12-10T18:54:55.031Z",
   "figs": [
     {
       "sw_kod": "sw1412",
@@ -2608,6 +2608,30 @@
     {
       "sw_kod": "sw1250",
       "nazev": "Vice Admiral Sloane"
+    },
+    {
+      "sw_kod": "sw0257a",
+      "nazev": "Luke Skywalker - Celebration, Yellow Jacket, White Pupils"
+    },
+    {
+      "sw_kod": "sw1199",
+      "nazev": "Luke Skywalker (Dagobah, Tan Tank Top)"
+    },
+    {
+      "sw_kod": "sw0331",
+      "nazev": "Clone Trooper, 104th Battalion 'Wolfpack' (Phase 1) - Sand Blue Markings, White Jet Pack, Large Eyes"
+    },
+    {
+      "sw_kod": "sw0438",
+      "nazev": "Clone Trooper Sergeant (Phase 1) - Scowl"
+    },
+    {
+      "sw_kod": "sw0027",
+      "nazev": "Qui-Gon Jinn (Yellow Head)"
+    },
+    {
+      "sw_kod": "sw1193",
+      "nazev": "Bib Fortuna - Black Robe, Reddish Brown Straps"
     }
   ],
   "sets": [
