@@ -1,6 +1,10 @@
 {
-  "generated": "2026-12-16T16:50:05.779Z",
+  "generated": "2026-12-24T19:35:41.319Z",
   "figs": [
+    {
+      "sw_kod": "sw1435",
+      "nazev": "Wicket (Ewok) - Molded Dark Orange Hood with Wrinkles"
+    },
     {
       "sw_kod": "sw1412",
       "nazev": "K-2SO Droid - Dark Silver Chest Panel"
@@ -2635,6 +2639,10 @@
     }
   ],
   "sets": [
+    {
+      "cislo": "75430",
+      "nazev": "Wicket the Ewok"
+    },
     {
       "cislo": "75444",
       "nazev": "AT-RT Attack"
