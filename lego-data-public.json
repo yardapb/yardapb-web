@@ -1,6 +1,114 @@
 {
-  "generated": "2026-12-24T19:35:41.319Z",
+  "generated": "2026-12-25T20:12:03.500Z",
   "figs": [
+    {
+      "sw_kod": "sw0022",
+      "nazev": "Naboo Security Officer - Brown Uniform, Yellow Head, Police Hat"
+    },
+    {
+      "sw_kod": "sw1018",
+      "nazev": "Griff Halloran"
+    },
+    {
+      "sw_kod": "sw0672",
+      "nazev": "First Order TIE Fighter Pilot - Two White Lines on Helmet"
+    },
+    {
+      "sw_kod": "sw1029",
+      "nazev": "Darth Vader (20th Anniversary Torso)"
+    },
+    {
+      "sw_kod": "sw0891",
+      "nazev": "Admiral Caluan Ematt"
+    },
+    {
+      "sw_kod": "sw0906",
+      "nazev": "Yoda - Olive Green, Belt"
+    },
+    {
+      "sw_kod": "sw0695",
+      "nazev": "First Order Heavy Assault Stormtrooper (Rounded Mouth Pattern)"
+    },
+    {
+      "sw_kod": "sw1230",
+      "nazev": "Luthen Rael"
+    },
+    {
+      "sw_kod": "sw0401",
+      "nazev": "Imperial AT-ST Pilot / Driver (Plain Helmet, Dual Sided Head)"
+    },
+    {
+      "sw_kod": "sw0011a",
+      "nazev": "Chewbacca - Reddish Brown"
+    },
+    {
+      "sw_kod": "sw1549",
+      "nazev": "Boba Fett - Dark Tan Printed Pauldron, Helmet, Jet Pack, Printed Arms and Legs, Nougat Head"
+    },
+    {
+      "sw_kod": "sw1012",
+      "nazev": "Kaz Xiono"
+    },
+    {
+      "sw_kod": "sw0862",
+      "nazev": "Resistance Bombardier (Nix Jerd)"
+    },
+    {
+      "sw_kod": "sw0858",
+      "nazev": "Finn - Medium Nougat Worn Jacket, Pearl Dark Gray Legs with Holster"
+    },
+    {
+      "sw_kod": "sw0848",
+      "nazev": "Kordi - Dark Green Legs"
+    },
+    {
+      "sw_kod": "sw0840",
+      "nazev": "Bala-Tik"
+    },
+    {
+      "sw_kod": "sw0574a",
+      "nazev": "Ezra Bridger - Dark Tan Vest, Helmet"
+    },
+    {
+      "sw_kod": "sw1081",
+      "nazev": "Wedge Antilles - Printed Legs, Three Bullets"
+    },
+    {
+      "sw_kod": "sw0819",
+      "nazev": "Rebel Pilot A-wing - Green Jumpsuit with Dark Tan Vest (Jake Farrell)"
+    },
+    {
+      "sw_kod": "sw0657",
+      "nazev": "First Order Snowtrooper with Kama"
+    },
+    {
+      "sw_kod": "sw0616",
+      "nazev": "Sabine Wren - Dark Blue Hair with Orange Highlights"
+    },
+    {
+      "sw_kod": "sw0467",
+      "nazev": "Battle Droid - Dark Orange, Angled Arm and Straight Arm"
+    },
+    {
+      "sw_kod": "sw1200",
+      "nazev": "Astromech Droid, R2-D2 - Dirt Stains on Front and Back, with Dirt Stains on Top Panels"
+    },
+    {
+      "sw_kod": "sw0997a",
+      "nazev": "Imperial Stormtrooper - Male, Dual Molded Helmet with Black Panels on Back, Light Nougat Head, Scowl"
+    },
+    {
+      "sw_kod": "sw1070",
+      "nazev": "Yuletide Squadron Pilot"
+    },
+    {
+      "sw_kod": "sw1071",
+      "nazev": "Yoda - Olive Green, Red Santa Jacket, Dark Green Short Legs"
+    },
+    {
+      "sw_kod": "sw0527a",
+      "nazev": "Astromech Droid, R2-D2 - Flat Silver Head, Lavender Dots and Small Receptor"
+    },
     {
       "sw_kod": "sw1435",
       "nazev": "Wicket (Ewok) - Molded Dark Orange Hood with Wrinkles"
@@ -604,10 +712,6 @@
     {
       "sw_kod": "sw0762",
       "nazev": "Bespin Guard - Light Nougat Head, Detailed Gold Trim, Furrowed Eyebrows"
-    },
-    {
-      "sw_kod": "sw0527a",
-      "nazev": "Astromech Droid, R2-D2 - Flat Silver Head, Lavender Dots and Small Receptor"
     },
     {
       "sw_kod": "sw0831a",
@@ -2639,6 +2743,10 @@
     }
   ],
   "sets": [
+    {
+      "cislo": "4002019",
+      "nazev": "2019 Employee Exclusive - Christmas X-wing"
+    },
     {
       "cislo": "75430",
       "nazev": "Wicket the Ewok"
