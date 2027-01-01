@@ -91,7 +91,11 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 function karta(x, t) {
   const d = el('div', 'fig'), pic = el('div', 'pic'), img = el('img');
   img.loading = 'lazy'; img.alt = ''; img.src = IMG[t](x.kod);
-  img.onerror = () => img.replaceWith(el('span', 'bez', 'Bez obrázku'));
+  img.onerror = () => {
+    // Některé sety nemají na BrickLinku obrázek krabice (ON), jen obrázek setu (SN).
+    if (t === 'sets' && img.src.includes('/ON/')) img.src = img.src.replace('/ON/', '/SN/');
+    else img.replaceWith(el('span', 'bez', 'Bez obrázku'));
+  };
   pic.append(img);
   d.append(pic, el('h3', '', x.nazev), el('p', 'mut code', x.kod));
   return d;
