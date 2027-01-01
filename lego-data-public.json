@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T08:23:29.306Z",
+  "generated": "2027-01-01T19:24:39.321Z",
   "figs": [
     {
       "sw_kod": "sw0022",
@@ -2743,6 +2743,14 @@
     }
   ],
   "sets": [
+    {
+      "cislo": "75478",
+      "nazev": "Rebel Y-Wing Starfighter"
+    },
+    {
+      "cislo": "75482",
+      "nazev": "Up-Scaled Luke Skywalker Minifigure"
+    },
     {
       "cislo": "4002019",
       "nazev": "2019 Employee Exclusive - Christmas X-wing"
